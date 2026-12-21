@@ -105,6 +105,7 @@ cmake --build build
 
 ## Roadmap
 
+- [ ] **Before week 1:** [C++ quick review](docs/cpp-review.md)
 - [ ] **Week 1:** `Order` and `OrderBook`, limit orders, basic matching, CSV reader
 - [ ] **Week 2:** partial fills, cancels, market orders, full test suite
 - [ ] **Week 3:** benchmark 1M orders, then optimize (memory pools, fewer copies, better data structures)
